@@ -4,7 +4,7 @@ Unfortunately, due to the recent changes GIANTS Software has made to its modding
 
 **Unless GIANTS Software reconsiders or changes its new licensing and packaging requirements, I currently have no intention of continuing development or releasing V5. As things stand, this project is effectively dead.**
 
-The specific issue I'm referring to is **[FIL-03 – No unused, source or cache files in the ZIP](https://www.farming-simulator.com/newsArticle.php?lang=en&country=us&news_id=724#FIL-03)**.
+The specific issue I'm referring to is **[FIL-03 – No unused, source or cache files in the ZIP](https://www.farming-simulator.com/newsArticle.php?lang=en&country=us&news_id=724#FIL-03) **.
 
 ## Why is this a problem?
 
