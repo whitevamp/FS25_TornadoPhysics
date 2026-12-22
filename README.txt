@@ -26,7 +26,7 @@ To handle those requirements, I created a dedicated `README_credits.txt` file do
 
 You can find that file here:
 
-- [`README_credits.txt`](README_credits.txt)
+- [`README_credits.txt`](https://github.com/whitevamp/FS25_TornadoPhysics/blob/dev-V5/README_credits.txt)
 
 ## The problem with FIL-03
 
