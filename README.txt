@@ -1,3 +1,65 @@
+# Project Development Status – V5 Development Suspended
+
+Unfortunately, due to the recent changes GIANTS Software has made to its modding guidelines, I've made the decision to suspend all further development on the `dev-V5` branch of this project.
+
+**Unless GIANTS Software reconsiders or changes its new licensing and packaging requirements, I currently have no intention of continuing development or releasing V5. As things stand, this project is effectively dead.**
+
+The specific issue I'm referring to is **[FIL-03 – No unused, source or cache files in the ZIP](https://www.farming-simulator.com/newsArticle.php?lang=en&country=us&news_id=724#FIL-03)**.
+
+## Why is this a problem?
+
+For those wondering why this particular rule is such a problem for this project, here's some background.
+
+One of the things I wanted to introduce with V5 was a much greater emphasis on real-world data.
+
+Rather than relying entirely on fictional or manually estimated values, I wanted to incorporate actual statistical information from around the world.
+
+This involved gathering tornado statistics from multiple countries, which would be used to help make the tornado system more representative of real-world conditions.
+
+I was also working on introducing a farm insurance system. For that, I wanted to use actual agricultural insurance information and statistics from different countries rather than simply inventing insurance values and policies.
+
+I spent considerable time researching and collecting this information. Claude also helped me with some of that research and gathering process.
+
+The important part is that the information came from various external sources, each with its own usage and licensing conditions. These sources permitted the use and redistribution of their information, provided that I properly identified where the information came from and included the applicable licensing and attribution details.
+
+To handle those requirements, I created a dedicated `README_credits.txt` file documenting the sources, applicable licenses, copyright information and how the collected information was being used or modified.
+
+You can find that file here:
+
+- [`README_credits.txt`](README_credits.txt)
+
+## The problem with FIL-03
+
+This brings me directly to GIANTS' new FIL-03 requirement, which explicitly prohibits including `.txt` and license files in the distributed mod ZIP.
+
+That creates a serious problem for this project.
+
+I have licensing and attribution obligations associated with some of the third-party data I've incorporated into the upcoming changes. Simply removing the credits and licensing documentation from the mod package isn't something I'm willing to do.
+
+Hosting that information somewhere else, such as GitHub, isn't necessarily an acceptable solution either. The documentation needs to accompany the distributed material where the applicable licensing conditions require it.
+
+I'm not willing to put myself in a potentially difficult legal situation simply because GIANTS' packaging requirements don't accommodate the documentation required by the licenses of the material I've used.
+
+I completely understand the reasoning behind wanting clean mod packages and removing unnecessary development files. I have no objection to that. However, legally required licensing and attribution documentation is not unnecessary clutter, and I don't believe modders should be forced to choose between complying with GIANTS' rules and respecting the licensing conditions of third-party material.
+
+## What does this mean for TornadoPhysics V5?
+
+For now, development on the `dev-V5` branch is suspended.
+
+I may leave the unfinished development branch available here on GitHub, but I currently see little reason to spend additional time finishing a project that I may ultimately be unable to distribute through ModHub without compromising the licensing requirements I've worked to respect.
+
+Could I finish it and release it exclusively through GitHub? Technically, yes. But realistically, how many people would actually find and download it that way? If only a handful of people end up using it, it's difficult to justify the additional development time.
+
+I'm not making this decision lightly. I've already invested a considerable amount of time and effort into this project, and I had plans for where I wanted to take it with V5.
+
+However, unless GIANTS Software changes or clarifies FIL-03 to allow legally required licensing, copyright and attribution documentation to accompany distributed mods, I don't see a reasonable path forward for this project.
+
+**At this point, the future of TornadoPhysics V5 is in GIANTS Software's hands.**
+
+If they provide a reasonable solution that allows me to meet both their modding requirements and my third-party licensing obligations, I may reconsider continuing development.
+
+Until then, V5 development is on hold.
+
 ========================================================================
                      TORNADO PHYSICS (Release 5.0.0.0)
                    Advanced Weather Destruction Engine
